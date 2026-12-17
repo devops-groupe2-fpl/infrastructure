@@ -16,8 +16,7 @@ spec:
     spec:
       containers:
         - name: panier
-          # Remplacer DOCKERHUB_USER par le compte Docker Hub du groupe
-          image: zakaria/panier:v1
+          image: zakiar3312/panier:v1
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3001

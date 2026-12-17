@@ -16,8 +16,7 @@ spec:
     spec:
       containers:
         - name: catalogue
-          # Remplacer DOCKERHUB_USER par le compte Docker Hub du groupe
-          image: DOCKERHUB_USER/catalogue:v1
+          image: ouzziki/catalogue:v10
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 3000

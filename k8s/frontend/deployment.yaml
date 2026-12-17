@@ -16,8 +16,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          # Remplacer DOCKERHUB_USER par le compte Docker Hub du groupe
-          image: DOCKERHUB_USER/frontend:v1
+          image: ouzziki/frontend:v10
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 80
