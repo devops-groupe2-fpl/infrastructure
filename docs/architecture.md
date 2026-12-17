@@ -193,3 +193,13 @@ Le frontend (nginx statique) n'a pas d'endpoint `/health` : la vérification uti
 | Endpoint `/health` du Frontend | Ajouter un `location /health` dans nginx.conf | Ouzziki |
 | Nom du compte Docker Hub | Fixer le compte utilisé par les pipelines | Groupe |
 | Mot de passe PostgreSQL | Définir et stocker dans un Secret | Zakaria |
+
+## 10. Images déployées
+
+| Service | Image | Remarque |
+|---|---|---|
+| Catalogue | `ouzziki/catalogue:v10` | build Jenkins d'Ouzziki |
+| Frontend | `ouzziki/frontend:v10` | pas encore de `/health` dans cette image : checks sur `/` |
+| Panier | `zakiar3312/panier:v1` | |
+| Commandes | à définir | en attente de l'image de Hasna (ignoré par `deploy-all.sh`) |
+| PostgreSQL | `postgres:16-alpine` | |

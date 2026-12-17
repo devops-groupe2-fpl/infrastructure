@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: commandes-config
+  labels:
+    app: commandes
+data:
+  PORT: "3002"
+  # À compléter avec Hasna si Commandes utilise une base de données
+  # (l'URL de connexion ira alors dans un Secret, comme pour le Catalogue).
