@@ -142,3 +142,11 @@ Résultat attendu : le service repasse en **OK** (vert) et une alerte `[RECOVERY
 docker stop nagios
 docker rm nagios        # supprime aussi la configuration chargée
 ```
+
+## 12. Résultat du test (17/12/2026)
+
+Scénario exécuté sur Minikube (WSL) avec `kubectl scale deploy panier --replicas=0` puis `--replicas=1` :
+
+- Alerte DOWN reçue : ✅
+- Notification de retour UP (RECOVERY) : ✅
+- Commandes reste CRITICAL (503) tant que son image n'est pas publiée : comportement attendu.
